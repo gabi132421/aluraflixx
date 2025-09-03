@@ -1,0 +1,102 @@
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ALURAFLIX - Olivia Rodrigo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #3a055d;
+      color: #fff97e;
+      margin: 20px;
+      text-align: center;
+    }
+    header {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 30px;
+      color: #ffffff;
+    }
+    h1 {
+      color: #fff97e;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.2rem;
+      color: #fff97e;
+      margin-bottom: 30px;
+    }
+
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-items: center;
+      margin-bottom: 40px;
+    }
+
+    .video-container img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(255, 218, 10, 0.811);
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .video-container img:hover {
+      transform: scale(1.05);
+    }
+
+    .video-title {
+      margin-top: 8px;
+      font-size: 1rem;
+      color: #fff97e;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>ALURAFLIX</header>
+  <h1>Playlist: Olivia Rodrigo</h1>
+  <p>Uma seleção especial de clipes e performances da diva!</p>
+
+  <div class="grid-container">
+    <div class="video-container">
+      <a href="https://www.youtube.com/watch?v=gNi_6U5Pm_o" target="_blank">
+        <img src="https://img.youtube.com/vi/gNi_6U5Pm_o/hqdefault.jpg" alt="Olivia Rodrigo - good 4 u" />
+      </a>
+      <div class="video-title">good 4 u</div>
+    </div>
+
+    <div class="video-container">
+      <a href="https://www.youtube.com/watch?v=cii6ruuycQA" target="_blank">
+        <img src="https://img.youtube.com/vi/cii6ruuycQA/hqdefault.jpg" alt="Olivia Rodrigo - drivers license" />
+      </a>
+      <div class="video-title">drivers license</div>
+    </div>
+
+    <div class="video-container">
+      <a href="https://www.youtube.com/watch?v=XwQ7lpnxj0o" target="_blank">
+        <img src="https://img.youtube.com/vi/XwQ7lpnxj0o/hqdefault.jpg" alt="Olivia Rodrigo - happier" />
+      </a>
+      <div class="video-title">happier</div>
+    </div>
+
+    <div class="video-container">
+      <a href="https://www.youtube.com/watch?v=OOgvDiXl6hA" target="_blank">
+        <img src="https://img.youtube.com/vi/OOgvDiXl6hA/hqdefault.jpg" alt="Olivia Rodrigo - all i wanted" />
+      </a>
+      <div class="video-title">all i wanted</div>
+    </div>
+
+    <div class="video-container">
+      <a href="https://www.youtube.com/watch?v=HrZyFm7-U80" target="_blank">
+        <img src="https://img.youtube.com/vi/HrZyFm7-U80/hqdefault.jpg" alt="Olivia Rodrigo - favorite crime" />
+      </a>
+      <div class="video-title">favorite crime</div>
+    </div>
+  </div>
+
+</body>
+</html>
